@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+.next/
+.env
+__pycache__/
+.venv/
+*.class
+*.o
+*.exe
+Library/
+Temp/
+Logs/
+obj/
+bin/
